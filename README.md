@@ -31,8 +31,8 @@ Welcome to <a href="https://github.com/fxkevink/">my <b>GitHub</b></a> <b>Reposi
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFE000,35:FFFFFF,70:0047A0,90:0047A0,100:FF0000" width="100%" alt="divider" />
 
 ## About me 😆
-<!-- -- 🏫 I am curently a software engineer based in Busan, Korea -->
-- 🏫 I am currently a researcher & system developer at <a href="https://www.realsecu.net"><b>(주) 리얼시큐 (RealSecu Co., Ltd.)</b></a>, <b>Korea</b>
+- 🏫 I am curently a software engineer based in Busan, Korea
+<!--- 🏫 I am currently a researcher & system developer at <a href="https://www.realsecu.net"><b>(주) 리얼시큐 (RealSecu Co., Ltd.)</b></a>, <b>Korea</b> -->
 - 🎓 I graduated from <a href="https://its.ac.id"><b>ITS Surabaya</b></a>, <b>Indonesia</b> and <a href="https://inslab.pusan.ac.kr/enslab/26830/subview.do"><b>PNU (부산대학교)</b></a>, <b>Korea</b>
 - 🌱 I am interested in Computer Vision, IoT, and Web & Mobile Development, also sometimes UI/UX for my computer field
 - 🥤 I am not a coffee drinker, tbh I prefer tea :)
